@@ -1,0 +1,7 @@
+{
+  "name": "NanoThumb - AI Thumbnail Studio",
+  "description": "A powerful AI-driven thumbnail generator and editor powered by Gemini 2.5 Flash Image (Nano Banana). Create stunning visuals from text prompts and edit them instantly with natural language.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
